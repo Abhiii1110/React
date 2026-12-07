@@ -1,0 +1,32 @@
+h1{
+  margin: 1% 2%;
+  padding: 3% 0;
+  color: red;
+  background-color: rgb(89, 165, 232);
+  text-align: center;
+}
+
+ul{
+  margin: 2% 2%;
+  padding: 2% 0;
+  background-color: rgb(149, 241, 211);
+  text-align: center;
+}
+
+h2,h3{
+  margin:  2%;
+  padding: 2% 0;
+  text-align: center;
+}
+h2{
+  background-color: rgb(204, 235, 103);
+
+}
+h3{
+  background-color: rgb(235, 103, 215);
+}
+
+table{
+  margin: auto;
+  border: 2px solid red;
+}

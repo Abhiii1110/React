@@ -1,0 +1,39 @@
+/* Blog.css */
+
+/* Style for the blog image */
+.blog-image {
+  width: 100%;
+  max-width: 150px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* Additional style for container, title, and text elements */
+h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+}
+
+.blog-container {
+  border: 2px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 600px;
+  margin: 20px auto;
+  background-color: #f9f9f9;
+}
+
+.blog-author {
+  font-size: 16px;
+  color: #555;
+  font-style: italic;
+  margin-bottom: 10px;
+}
